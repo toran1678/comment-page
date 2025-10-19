@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giscus 댓글 시스템 테스트</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Giscus 댓글 시스템 테스트 페이지</h1>
+        
+        <div class="article-content">
+            <h2>샘플 글 제목</h2>
+            <p>이것은 Giscus 댓글 시스템을 테스트하기 위한 샘플 페이지입니다.</p>
+            <p>GitHub Discussions를 기반으로 한 Giscus는 정적 사이트에서 댓글 기능을 쉽게 추가할 수 있게 해줍니다.</p>
+            <p>아래 댓글 섹션에서 Giscus가 제대로 작동하는지 확인해보세요!</p>
+        </div>
+        
+        <div class="config-info">
+            <h3>⚙️ 설정 정보</h3>
+            <p><strong>Repository:</strong> <code>YOUR_USERNAME/YOUR_REPO</code></p>
+            <p><strong>Category:</strong> <code>General</code></p>
+            <p><strong>Theme:</strong> <code>preferred_color_scheme</code></p>
+            <p><strong>Mapping:</strong> <code>pathname</code></p>
+        </div>
+        
+        <div class="note">
+            <strong>📝 참고사항:</strong> 실제 사용을 위해서는 GitHub 저장소에서 Discussions를 활성화하고, Giscus 설정에서 올바른 repository 정보를 입력해야 합니다.
+        </div>
+        
+        <div class="giscus-section">
+            <h2>💬 댓글</h2>
+            <!-- Giscus 댓글 시스템이 여기에 로드됩니다 -->
+            <script src="https://giscus.app/client.js"
+                    data-repo="YOUR_USERNAME/YOUR_REPO"
+                    data-repo-id="YOUR_REPO_ID"
+                    data-category="General"
+                    data-category-id="YOUR_CATEGORY_ID"
+                    data-mapping="pathname"
+                    data-strict="0"
+                    data-reactions-enabled="1"
+                    data-emit-metadata="0"
+                    data-input-position="bottom"
+                    data-theme="preferred_color_scheme"
+                    data-lang="ko"
+                    crossorigin="anonymous"
+                    async>
+            </script>
+        </div>
+    </div>
+    
+    <!-- Giscus가 로드되지 않았을 때의 폴백 메시지 -->
+    <noscript>
+        <div style="text-align: center; padding: 20px; background: #f8f9fa; border-radius: 8px; margin: 20px 0;">
+            <p>댓글을 보려면 JavaScript를 활성화해주세요.</p>
+        </div>
+    </noscript>
+</body>
+</html>
